@@ -1255,6 +1255,7 @@ server <- function(input, output, session) {
       paste0("Monthly_Financial_Report_", format(Sys.Date(), "%Y_%m"), ".pdf")
     },
     content = function(file) {
+      removeModal()
       req(auth_rv$is_logged_in)
       conn <- create_connection()
       on.exit(dbDisconnect(conn))
