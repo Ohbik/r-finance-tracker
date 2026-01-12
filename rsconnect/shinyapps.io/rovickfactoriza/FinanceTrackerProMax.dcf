@@ -1,0 +1,12 @@
+name: FinanceTrackerProMax
+title: FinanceTrackerProMax
+username: rovickfactoriza
+account: rovickfactoriza
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16388270
+bundleId: 11414130
+url: https://rovickfactoriza.shinyapps.io/FinanceTrackerProMax/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

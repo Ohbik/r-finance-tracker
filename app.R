@@ -820,20 +820,27 @@ ui <- fluidPage(
         border-radius: 4px;
         transition: width 0.3s ease;
       }
-      .graph-section {
-  display: flex;
+      .graph-insights-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 20px;
-  flex-wrap: wrap;
-  margin-top: 30px;
+  margin-bottom: 25px;
 }
 
 .graph-card {
-  flex: 1;
-  min-width: 300px;
-  background-color: #1e293b;
-  padding: 20px;
-  border-radius: 10px;
-  color: #f1f5f9;
+  background: rgba(20, 27, 45, 0.8);
+  border-radius: 20px;
+  padding: 30px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.graph-card h3 {
+  color: #10b981;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
 }
 
 .budget-progress-card {
@@ -935,20 +942,17 @@ ui <- fluidPage(
         # Graph & Insights Panel (Below Header)
         # -------------------------
         div(class = "graph-insights-section",
-            
             # Monthly Income vs Expenses
             div(class = "graph-card",
                 tags$h3("📊 Monthly Income vs Expenses"),
                 plotlyOutput("monthly_bar_chart", height = "300px")
             ),
-            div(style = "height: 30px;"),  # Adds vertical space between graphs
             # Category-wise Expenses Pie Chart
             div(class = "graph-card",
                 tags$h3("🍰 Expenses by Category"),
                 plotlyOutput("category_pie_chart", height = "300px")
             )
         ),
-        
         # -------------------------
         # Navigation Section
         # -------------------------
